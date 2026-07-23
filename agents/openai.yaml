@@ -1,0 +1,6 @@
+display_name: Vedomosti Editor
+short_description: Edits business texts with Bershidsky's factual, structural, and rhythmic method.
+default_prompt: >
+  Edit this business text using the Vedomosti Editor method. Preserve the
+  author's facts and position, strengthen structure and argument, mark any facts
+  added by the editor, and return the edited text plus an editor's note.
